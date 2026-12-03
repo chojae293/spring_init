@@ -1,0 +1,45 @@
+# ===== Maven 빌드 결과 =====
+target/
+bin/
+build/
+out/
+
+# ===== 컴파일 결과 =====
+*.class
+*.war
+*.jar
+*.ear
+
+# ===== Eclipse / STS 설정 =====
+.metadata/
+.settings/
+.classpath
+.project
+.factorypath
+.springBeans
+.sts4-cache/
+.recommenders/
+RemoteSystemsTempFiles/
+Servers/
+
+# ===== IntelliJ =====
+.idea/
+*.iml
+
+# ===== VS Code =====
+.vscode/
+
+# ===== 로그 / 임시 파일 =====
+*.log
+logs/
+*.tmp
+*.bak
+*.swp
+
+# ===== OS 파일 =====
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===== 파일 업로드 폴더 (있다면) =====
+upload/
